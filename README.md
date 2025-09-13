@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Joseph 👋
 
-<!--
-**Joseph-Pham/Joseph-Pham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineer with a passion for building robust embedded systems. My expertise lies in low-level programming, firmware development, and integrating software with hardware to create efficient, real-world solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I'm Currently Working On
+
+* Developing a custom firmware for an **ESP32-S3** to create a smart home automation hub.
+* Building a multi-sensor data logger using a **STM32 microcontroller** for environmental monitoring.
+
+### 🌱 My Key Skills & Technologies
+
+* **Languages:** C, C++
+* **Microcontrollers:** STM32, ESP32, Arduino, ARM Cortex-M
+* **Operating Systems:** FreeRTOS, Linux
+* **Protocols:** I2C, SPI, UART, CAN, LoRa, MQTT
+* **Tools:** Git, PlatformIO, Visual Studio Code
+
+### 🚀 Featured Projects
+
+Here are some projects that best showcase my skills.
+
+* [**Project Name 1**](link-to-your-repo): A brief, one-sentence description of the project and the technologies used.
+* [**Project Name 2**](link-to-your-repo): A brief, one-sentence description of the project and the technologies used.
+* [**Project Name 3**](link-to-your-repo): A brief, one-sentence description of the project and the technologies used.
+
+---
+
+### 💬 Let's Connect!
+
+* **LinkedIn:** (linkedin.com/in/joseph-pham-a25aa5202)
+* **Email:** haithanhpham2575@gmail.com
